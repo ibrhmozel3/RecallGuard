@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/clean/
+data/recallguard.db
+*.tmp
+.DS_Store
+.vscode/
+.idea/
